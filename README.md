@@ -1,5 +1,7 @@
 # ralph-loop
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Continuous improvement loop for coding workflows -- analyzes code patterns across your tools and auto-generates OpenClaw skills.
 
 ## What It Does
